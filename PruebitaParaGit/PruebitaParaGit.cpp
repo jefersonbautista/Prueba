@@ -28,6 +28,5 @@ int main() {
     cout << "La multiplicacion es: " << multiplicacion << endl;
     cout << "La division es: " << division << endl;
 
-
     return 0;
 }
